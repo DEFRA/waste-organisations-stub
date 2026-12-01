@@ -20,7 +20,8 @@ public static class TrustStore
             .GetEnvironmentVariables()
             .Cast<DictionaryEntry>()
             .Where(entry =>
-                entry.Key.ToString()!.StartsWith("TRUSTSTORE") && IsBase64String(entry.Value!.ToString() ?? "")
+                entry.Key.ToString()!.StartsWith("TRUSTSTORE")
+                && IsBase64String(entry.Value!.ToString() ?? "")
             )
             .Select(entry =>
             {
