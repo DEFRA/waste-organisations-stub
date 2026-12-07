@@ -16,7 +16,7 @@ RUN dotnet publish WasteOrganisationsStub -c Release -o /home/dotnet/publish /p:
 
 # Final production image
 #  - Defra .NET 10 runtime image (Alpine); pinned as for the build stage, at the same version
-FROM defradigital/dotnetcore:2.1.9-dotnet10.0@sha256:5277a59c73643588d3555ac4ca340de8a2e9500d9e37ebef4ba9c3049bb12a15 AS production
+FROM defradigital/dotnetcore:2.1.10-dotnet10.0@sha256:e1d6bf55e7574915abe1ca899dd9739febfa0c77ce4ca100937ad181c4de9e9e AS production
 
 # Add curl to template.
 # CDP PLATFORM HEALTHCHECK REQUIREMENT
