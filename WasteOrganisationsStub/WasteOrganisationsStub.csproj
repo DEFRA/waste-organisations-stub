@@ -22,6 +22,8 @@
     <PackageReference Include="Serilog.Sinks.Async" Version="2.2.0" />
     <PackageReference Include="Elastic.CommonSchema.Serilog" Version="9.0.0" />
     <PackageReference Include="Elastic.Serilog.Enrichers.Web" Version="9.0.0" />
+    <!-- System.Text.Json overriden until other dependencies are updated to no longer reference v11.0.0 -->
+    <PackageReference Include="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>
